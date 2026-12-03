@@ -1,0 +1,8 @@
+{
+  "name": "campus-toolkit-module-template",
+  "version": "0.1.0",
+  "private": true,
+  "description": "campus-toolkit 功能模組起始模板",
+  "license": "MIT",
+  "scripts": {}
+}
