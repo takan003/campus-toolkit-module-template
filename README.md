@@ -1,5 +1,7 @@
 # campus-toolkit 功能模組起始模板
 
+[![CI](https://github.com/takan003/campus-toolkit-module-template/actions/workflows/ci.yml/badge.svg)](https://github.com/takan003/campus-toolkit-module-template/actions/workflows/ci.yml)
+
 這是一個可以直接開工的空白模組。裡面已經放好：
 
 1. 模組骨架與必要目錄。
@@ -132,6 +134,7 @@ npm run validate
 4. 響應式版面與無寫死色票。
 5. `auditActions` 與 `logActivity`。
 6. `AGENTS.md` 給 AI 的邊界與驗收規則。
+7. GitHub Actions：push／PR 時自動跑 `module-check`。
 
 ## 授權
 
