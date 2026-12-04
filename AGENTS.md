@@ -39,7 +39,7 @@
 1. 只 import 宿主公開面白名單；不得 import 其他模組或宿主私有檔。
 1. 不得新增 npm 依賴；`package.json` 只能有 `scripts`。
 1. 不得使用 `node:`、`eval`、`new Function`、變數動態 import。
-1. 不得枚舉 `process.env` 或讀取宿主秘密；模組秘密用 `moduleSecret()`。
+1. 不得枚舉 `process.env` 或讀取宿主秘密；目前模組專屬密鑰尚未列入公開面，需要秘密時先與維護者討論。
 1. 只能存取 `dataCollections` 宣告的集合；第三方集合用 `<value>_` 前綴。
 1. 禁止 `users`、`settings`、`activityLog`、`revokedJTIs`。
 1. `announcements`／`calendarEvents` 只能走掛勾函式。
