@@ -28,6 +28,12 @@ jobs:
         with:
           node-version: 22
 
+      # 只檢查本 repo 的檔案，避免掃到 checkout 進來的 .module-sdk
+      - name: Prepare module files
+        run: |
+          mkdir -p "$RUNNER_TEMP/module"
+          git archive HEAD | tar -x -C "$RUNNER_TEMP/module"
+
       # 主程式版本升級時，同步調整 --host-version
       - name: Module check
-        run: node .module-sdk/bin/module-check.mjs . --host-version 0.704
+        run: node .module-sdk/bin/module-check.mjs "$RUNNER_TEMP/module" --host-version 0.704
