@@ -2,13 +2,13 @@
 
 > 本 repo 是 `campus-toolkit` 的功能模組起始模板。
 > 完整規則與範例：<https://github.com/takan003/campus-toolkit-marketplace/blob/main/功能模組開發指南.md>
-> 市集目前採邀請制；未受邀不要送 PR。
+> 市集採公開招募＋邀請審核：任何人都可先開 issue 申請，取得維護者邀請後才可送投稿 PR。
 
 ## 專案定位
 
 1. 本 repo 的模組代碼 `value` 目前是 `helloModule`（佔位值，實作前先改成作者的模組代碼）。
 1. 主程式 A 位於 `<A 的絕對路徑>`；本模組以 `module:link --copy --watch` 掛載測試。
-1. 市集 C 位於 `<C 的絕對路徑>`；只有作者取得邀請後才能投稿。
+1. 市集 C 位於 `<C 的絕對路徑>`；市集採公開招募＋邀請審核，任何人都可先開 issue 申請，但只有作者取得邀請後才能投稿。
 1. 本 repo 是最終交付物；不要把 A 的程式碼複製進來，也不要修改 A。
 
 ## 任務邊界
@@ -18,7 +18,7 @@
 1. 不得 push A 的 `main` 或 C 的 `main`。
 1. 不得修改 C 的 `keys.json`、`scripts/`、`.github/`，或他人的模組／release。
 1. 不得自行把 `status` 改成 `reviewed`／`official`。
-1. 不得自行產生、讀取或提交私鑰、token、`.env`。
+1. 不得自行產生、讀取、提交私鑰或代作者簽章；簽章由作者本人用自己的私鑰執行，token／`.env` 不得提交。
 
 ## 必讀文件（依順序）
 
@@ -52,14 +52,14 @@
 
 ## 工作流程
 
-1. 先確認需求：`value`、身分、流程、資料、外部服務、測試帳號、是否已受邀。
+1. 先確認需求：`value`、身分、流程、資料、外部服務、測試帳號、是否已開 issue 申請並取得邀請。
 1. 建立骨架與 `module.json`，先跑 `node <A>/scripts/module-check.mjs <本 repo>`。
 1. 做最小管理頁＋API，掛載測試；401／404／lock `link-copy:` 都對才繼續。
 1. 實作資料層、API、頁面；每輪跑 module-check。
 1. 完成後跑 `<A>` 的 `npm run lint`、`npm run module:check -- <本 repo>`。
 1. 更新版本／changelog／README。
 1. 作者確認後才 commit／push 本 repo。
-1. 只有作者明確授權且已受邀，才協助 C 的投稿 PR（`experimental`）。
+1. 只有作者明確授權且已取得邀請，才協助 C 的投稿 PR（`experimental`）；簽章由作者本人用自己的私鑰執行。
 
 ## 掛載指令（在 A 執行）
 
