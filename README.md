@@ -11,7 +11,7 @@
 1. 給 AI Agent 的 `AGENTS.md`。
 1. 開發規劃書模板。
 
-> **市集目前採邀請制。** 請先取得維護者邀請，再送投稿 PR；未受邀的 PR 會直接關閉。
+> **市集採公開招募＋邀請審核。** 任何人都可先到市集 repo 開 issue（使用「模組投稿／邀請申請」表單）申請；維護者審核並邀請後才可送投稿 PR，未取得邀請的 PR 會直接關閉。
 > 完整規則與 AI 開發流程：  
 > <https://github.com/takan003/campus-toolkit-marketplace/blob/main/功能模組開發指南.md>
 
@@ -119,10 +119,10 @@ npm run module:uninstall -- <模組代碼>
 npm run lint
 ```
 
-在**市集**目錄執行（受邀投稿時）：
+在**市集**目錄執行（取得邀請並完成作者公鑰登記後；含旗標的指令用 `node` 直接跑）：
 
 ```bash
-npm run submit -- <模組路徑>
+node scripts/publish-module.mjs <模組路徑> --skip-commit --status experimental --sign-key <你的私鑰檔>
 npm run validate
 ```
 
